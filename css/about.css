@@ -1,0 +1,112 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #f9fbfd;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* === Section Title === */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #4caf50;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 5px;
+}
+
+/* === Container === */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+/* === About Content === */
+.about-content h2 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin-top: 1.5rem;
+    margin-bottom: 0.8rem;
+    position: relative;
+    cursor: default;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.about-content h2:hover {
+    color: #4caf50;
+    transform: translateX(5px);
+}
+
+.about-content p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s forwards;
+    animation-delay: 0.2s;
+}
+
+/* Add slight delay to paragraphs */
+.about-content p:nth-child(odd) {
+    animation-delay: 0.4s;
+}
+
+.about-content p:nth-child(even) {
+    animation-delay: 0.6s;
+}
+
+/* === Animations === */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === Additional Styling Enhancements === */
+.about-section {
+    background: #ffffff;
+    padding: 4rem 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .about-content h2 {
+        font-size: 1.4rem;
+    }
+    
+    .about-content p {
+        font-size: 0.95rem;
+    }
+}
